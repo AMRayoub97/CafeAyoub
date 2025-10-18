@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<title>Tipos Café</title>
+	<!-- TO DO: Metas -->
+	<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="ayoubAmmari">
+	<style>
+		* {
+			margin: 0;
+			padding: 0;
+			box-sizing: border-box;
+		}
+		html{
+			font-family: Arial, Helvetica, sans-serif;
+			font-size: 16px;
+			color: darkred;
+		}
+		body{ 
+			padding: 1.5em 3em;
+			background-color:#CCCC66;
+		}
+		div#container{
+			width: 100%;
+			display: table;
+		}
+		div#container>*{
+			display: table-cell;
+			vertical-align: top;
+		}
+		main section, main p, main article{
+			margin: 1.5em 0;
+		}
+		#izquierdo a{
+			color: rgba(246, 21, 9, 0.815);
+		}
+		header h1::before{
+			content: url("../img/grano.gif");
+		}
+	</style>
+</head>
+<body>
+	<header>
+		<!-- TO DO: Cabecera, y debajo linea hr -->
+		<h1>Tipos de Café</h1>
+		</hr>
+	</header>
+	<main>
+		<section id="parrafo">
+			<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation 
+				ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, 
+				sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+		</section>
+		<div id="container">
+			<div id="izquierdo">
+				<!-- TO DO: Aquí una lista de enlaces INTERNOS, o sea cada enlace va a "anchors" de la propia página -->
+				 <ul>
+					<li><a href="#ArabicaLavado">Café Árabica Lavado</a> </li>
+					<li><a href="#ArabicaNoLavado">Café Arábica  No Lavado</a> </li>
+					<li><a href="#cafeRobusta">Café Robusta</a> </li>
+					<li><a href="#ArabicaCaracolillo">Café Caracolillo</a> </li>
+				 </ul>
+			</div>
+			<div id="derecho">
+				<!-- TO DO: Imagen granos.jpg-->
+				 <img src="../img/granos.jpg">
+			</div>
+		</div>
+		<hr>
+		<section id="ArabicaLavado">
+			<!-- TODO: Un article por cada variedad,  y dentro de cada article -->
+			  <!-- Cabecer h2, con imagen del grano y titulo --->
+			  <!-- linea hr--> 
+			  <!-- Párrafo Lorem ipsum -->
+			  <!-- Enlace para ir arriba -->
+			   <article>
+					<div class="tituloArabicaLavado">
+						<img src="../img/grano.gif">
+						<h2>Café Árabica Lavado</h2>
+					</div>
+					</hr>
+					<p>El Café Arábica Lavado es un café de alta calidad elaborado a partir de granos de la variedad arábica, procesados mediante el método lavado o húmedo. Este proceso consiste en remover la pulpa del fruto antes de fermentar y secar los granos, lo que da como resultado un café limpio, brillante y con acidez pronunciada, además de sabores más delicados y frutales en comparación con otros métodos de procesamiento.</p>
+			   </article>
+			   <a href="#">Ir Arriba</a>
+			   <hr>
+		</section>
+		<section id="ArabicaNoLavado">
+			<!-- TODO: Un article por cada variedad,  y dentro de cada article -->
+			  <!-- Cabecer h2, con imagen del grano y titulo --->
+			  <!-- linea hr--> 
+			  <!-- Párrafo Lorem ipsum -->
+			  <!-- Enlace para ir arriba -->
+			   <article>
+					<div class="tituloArabicaNoLavado">
+						<img src="../img/grano.gif">
+						<h2>Café Árabica No Lavado</h2>
+					</div>
+					</hr>
+					<p>El **Café Arábica No Lavado** se procesa secando la cereza completa al sol, sin usar agua.
+						Esto le aporta un **cuerpo más intenso** y una **acidez suave**.
+						Sus sabores suelen ser **dulces y afrutados**, con aromas complejos.
+						Es ideal para quienes buscan una **taza rica y persistente**.
+					</p>
+			   </article>
+			   <a href="#">Ir Arriba</a>
+			   <hr>
+		</section>
+		<section id="cafeRobusta">
+			<!-- TODO: Un article por cada variedad,  y dentro de cada article -->
+			  <!-- Cabecer h2, con imagen del grano y titulo --->
+			  <!-- linea hr--> 
+			  <!-- Párrafo Lorem ipsum -->
+			  <!-- Enlace para ir arriba -->
+			   <article>
+					<div class="tituloRobusta">
+						<img src="../img/grano.gif">
+						<h2>Café Robusta</h2>
+					</div>
+					</hr>
+					<p>El Café Robusta (Coffea canephora) es una especie de café más resistente y con mayor contenido de cafeína que el Arábica. Se cultiva generalmente en **zonas bajas y cálidas**, tolera mejor plagas y enfermedades, y tiene un **sabor más fuerte, amargo y terroso**, con cuerpo denso y crema más espesa al prepararlo en espresso. Es común en mezclas de café instantáneo y espresso para aportar cuerpo y potencia.</p>
+			   </article>
+			   <a href="#">Ir Arriba</a>
+			   <hr>
+		</section>
+		<section id="ArabicaCaracolillo">
+			<!-- TODO: Un article por cada variedad,  y dentro de cada article -->
+			  <!-- Cabecer h2, con imagen del grano y titulo --->
+			  <!-- linea hr--> 
+			  <!-- Párrafo Lorem ipsum -->
+			  <!-- Enlace para ir arriba -->
+			   <article>
+					<div class="tituloCaracolillo">
+						<img src="../img/grano.gif">
+						<h2>Café Caracolillo</h2>
+					</div>
+					</hr>
+					<p>El **Café Caracolillo** es un grano pequeño y redondeado de **Arábica**, apreciado por su **sabor suave, dulce y afrutado**, y considerado de **alta calidad** por su tamaño y características especiales.</p>
+			   </article>
+			   <a href="#">Ir Arriba</a>
+			   <hr>
+		</section>		
+	</main>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<title>Contacto</title>
+	<!-- TO DO: Metas -->
+	 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="ayoubAmmari">
+	<style>
+		* {
+			margin: 0;
+			padding: 0;
+			box-sizing: border-box;
+		}
+		html{
+			font-family: Arial, Helvetica, sans-serif;
+			font-size: 16px;
+			color: darkred;
+		}
+		body{ 
+			padding: 1.5em 3em;
+			background-color:#CCCC66;
+		}
+		form p{
+			margin: 0.5em auto;
+		}
+		/* anadir imagen antes de h1 */
+		header h1:before{
+			content: url('../img/grano.gif');
+		}
+	</style>
+</head>
+<body>
+	<header>
+		<!-- TO DO: Cabecera (grano cafe y texto), y debajo linea hr -->
+		 <h1>Contacto </h1>
+		 <hr>
+	</header>
+	<hr>
+	<main>
+		<section id="parrafo">
+			<p>Si deseas ponerte en contacto con nosotros rellena este formulario y te contestaremos a la mayor brevedad posible</p>
+		</section>
+
+		<!-- TO DO: Formulario -->
+		<form>
+			<!-- cada linea es un <p> -->
+			<!-- dentro de cada <p> un label y su control asociado -->	
+				<p>
+					<label for="Nombre">Nombre*:</label>
+					<input type="text" name="Nombre" required autofocus maxlength="50">
+				</p>
+				<p>
+					<label for="Apellidos">Apellidos:</label>
+					<input type="text" name="Apellidos" maxlength="50">
+				</p>
+				<p>
+					<label for="Correo">Correo Electronico*:</label>
+					<input type="email" name="Correo" required maxlength="60" pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$">
+				</p>
+				<p>
+					<label for="edad">edad:</label>
+					<input type="number" min="18" max="99">
+				</p>
+				<p>
+					<label for="numeroTazas">Cuantas tazas de cafe tomas al dia?</label>
+					<br>
+					<input type="radio" name="unaTaza" checked>
+					<label for="unaTaza" >1 o 2 tazas</label>
+					<input type="radio" name="dosTaza">
+					<label for="dosTaza">2 o 5 tazas</label>
+					<input type="radio" name="cincoTaza">
+					<label for="cincoTaza">mas de 5 tazas</label>
+				</p>
+				<p>
+					<label for="cafeFavorita">que cafe te gusta mas?</label>
+					<br>
+					<select name="cafeFavorita[]" multiple>
+						<option selected value="">Arabica</option>
+						<option value="Robusta">Robusta</option>
+						<option value="Caracolillo">Caracolillo</option>
+					</select>
+				</p>
+				<p>
+					<label for="prepararCafe">Como te gusta preparar el cafe?</label>
+					<br>
+					<select name="FormasprepCafe" >
+						<option>Formas de preparar el cafe</option>
+						<option>Bombón</option>
+						<option>Solo</option>
+						<option>Del tiempo</option>
+					</select>
+				</p>
+				<p>
+					<label for="tiempoCafe">Cuantos minutos pasas tomandote el cafe?</label>
+					<br>
+					0<input type="range" min="0" max="60">60
+				</p>
+				<p>
+					<label for="encontrado">Como nos has encontrado?</label>
+					<br>
+					<input type="text" name="encontrado" list="sugerencias" maxlength="100">
+				</p>
+				<p>
+					<label for="Nacimiento">Fecha de nacimiento:</label>
+					<input type="date" name="Nacimiento" min="1960-01-01" maxlength="2008-01-01">
+				</p>
+				<p>
+					<label for="comentario">comentario:</label>
+					<br>
+					<textarea name="info" cols="70" rows="7" maxlength="500"></textarea> 
+				</p>
+				<p>(Los campos con asterico (*) son oblegatorios)</p>
+
+				<input type="submit" value="enviar">
+				<button type="reset">Borrar</button>
+		</form>
+	</main>
+	<!-- TO DO: el datalist lo podeis poner aquí -->
+	<datalist id="sugerencias">
+    	<option value="anuncio de televisión">
+    	<option value="buscadores">
+    	<option value="un amigo">
+  	</datalist>
+</body>
+</html>

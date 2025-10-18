@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<title>Preparación</title>
+	<!-- TO DO: Metas -->
+	 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="ayoubAmmari">
+	<style>
+		* {
+			margin: 0;
+			padding: 0;
+			box-sizing: border-box;
+		}
+		html{
+			font-family: Arial, Helvetica, sans-serif;
+			font-size: 16px;
+			color: darkred;
+		}
+		body{ 
+			padding: 1.5em 3em;
+			background-color:#CCCC66;
+		}
+		main h3, aside h3{
+			margin: 0.5em 0;
+		}
+	</style>
+</head>
+<body>
+	<main>
+		<h3>Vídeo Youtube</h3>
+		<!-- TO DO-->
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/fcIUMbylhV4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>        
+		<h3>Video Descargado</h3>
+		<!-- TO DO: Control de video con 2 fuentes-->
+		<video controls>
+ 			<source src="discurso.ogv" type="video/ogg" >
+ 			<source src="../media/video1.mp4" type="video/mp4" >
+ 			Tu navegador no puede visualizar este vídeo.<br >
+ 			<a href="discurso.ogv"> Descarga el vídeo aquí</a></p>
+		</video>
+		<h3>Galeria de Fotos</h3>
+		<!-- TO DO: Intentar un carrusel o galería-->
+		<iframe src="galeria-cafe.html" scrolling="no" frameborder="0" allowfullscreen width="700" height="400"></iframe>
+	</main>
+	<aside>
+		<h3>Mapa Google</h3>
+			<!-- TO DO-->
+			<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127256.73484296992!2d-74.24751390273433!3d4.634548700000021!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9bdc7c4dd1c9%3A0xa269d96983b63f9c!2sCafe%20Colombia!5e0!3m2!1ses!2ses!4v1760808173124!5m2!1ses!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+		<h3>Tiempo Bogotá</h3>
+			<!-- TO DO: Busca un widget de meteorologia -->
+			<a class="weatherwidget-io" href="https://forecast7.com/en/4d71n74d07/bogota/" data-label_1="BOGOTÁ" data-label_2="WEATHER" data-theme="original" >BOGOTÁ WEATHER</a>
+			<script>
+				!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src='https://weatherwidget.io/js/widget.min.js';fjs.parentNode.insertBefore(js,fjs);}}(document,'script','weatherwidget-io-js');
+			</script>
+		<h3>Calendario</h3>
+			<!-- TO DO: Comparte un calendario publico de Google -->
+			<iframe src="https://calendar.google.com/calendar/embed?src=9759556630d432e15e6c0a4ee92e2bfaa23005d3393919f2d943b49ebc17dfc8%40group.calendar.google.com&ctz=Europe%2FMadrid" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
+		<h3>Noticias</h3>
+			<!-- TO DO: Busca widget de noticias o de sindicación RSS -->
+			<script src="https://elfsightcdn.com/platform.js" async></script>
+				<div class="elfsight-app-1dd065bc-ad08-49e3-9b38-1577e9f3b5cb" data-elfsight-app-lazy></div>	
+		<h3>Marcadores Deportivos</h3>
+			<!-- TO DO: Busca un widget del deporte que quieras -->
+			<iframe src="https://www.flashscore.es/" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
+		<h3>Otros</h3>
+			<!-- OPCIONAL: Incorpora cualquier otro widget-->
+			<iframe src="https://www.expansion.com/mercados/indices/ibex35_I.IB.html" height="300" width="800" frameborder="0" scrolling="no"></iframe>
+	</aside>	
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Galería Café</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: #fffaf3;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100%;
+    }
+    .galeria {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      scroll-behavior: smooth;
+      padding: 10px;
+    }
+    .galeria img {
+      height: 350px;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+    .galeria img:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="galeria">
+    <img src="https://images.unsplash.com/photo-1510626176961-4b57d4fbad03?w=800" alt="Café 1">
+    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800" alt="Café 2">
+    <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?w=800" alt="Café 3">
+    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=800" alt="Café 4">
+    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800" alt="Café 5">
+  </div>
+</body>
+</html>
